@@ -1,4 +1,8 @@
 Multi Threading - Python vs Net vs Rust
+* test for like immediate user await'able for a response experience ... not super long calculations
+* slaby test environment - some windows instance, debug mode...
+* how to tell if each algo impl was tailored per language strong points? how to implement Ie: Merge Sort, Traveling Salesman etc with Rust in mind...
+
 
 <img width="956" height="998" alt="Performance Comparison" src="https://github.com/user-attachments/assets/1c9e0eb6-a44c-4911-b40c-ae4e922ef955" />
 
@@ -14,6 +18,8 @@ NET
 * Span<T> Memory<int>
 * why this log with core count?
 * peak memory measurement - managed heap (pamiec zarzadzana) vs working set (pamiec procesu), Process.GetCurrentProcess()
+* Ai analiza algo co i dlaczego: W .NET Core implementacja równolegla (parallel) Merge Sort najlepiej sprawdza sie przy uzyciu Task Parallel Library (TPL). Zamiast tworzyc nowy watek dla kazdego podzialu, co mogloby doprowadzic do "eksplozji watków" i spadku wydajnosci, stosuje sie podejscie hybrydowe z tzw. progiem (threshold). wady i zalety technologi per problemy techniczne w domenie software lotniczej - pojedynczy uzytkownik vs wielu
+
 
 Python:
 * porownanie kodu python do oryginalu net - analiza funkcja z afunkcje pod dyskusje
