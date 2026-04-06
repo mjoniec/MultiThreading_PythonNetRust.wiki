@@ -32,22 +32,22 @@ Python:
 * co to jest uv python ??  - uv is (Rust-based) Python package manager and project manager designed to replace: pip, pip-tools, virtualenv, and pyenv
 
 Rust
-!!! Tryb Debug: Jesli uruchamiasz przez cargo run, kod jest bardzo wolny. Zawsze uzywaj cargo run --release do testów wydajnosciowych. Róznica moze byc 10-100 krotna.
-! Generator: thread_rng() jest kryptograficznie bezpieczny (ChaCha12), co jest wolniejsze niz prosty Random z C#. Jesli zalezy Ci na ekstremalnej predkosci, uzyj biblioteki rand_pcg (generator typu PCG).
-cargo
-czy rust jest w C++? ocb...
-C++ linker ?
-rayon
-W jezyku Rust najbardziej idiomatycznym sposobem na stworzenie dynamicznej listy liczb calkowitych jest uzycie struktury Vec<T> (wektora). W przeciwienstwie do tablic ([T; N]), które maja staly rozmiar znany juz w czasie kompilacji, wektory przechowuja dane na stercie (heap) i moga dowolnie rosnac lub zmniejszac sie w trakcie dzialania programu.
-typ modul crate
-mod use 
-Rust uses snake_case (simple_threadable_monte_carlo_pi.rs) for all file and directory names.
-Structs follow UpperCamelCase (also known as PascalCase).
-surowy identyfikator: rng.gen() >> rng.r#gen() - Slowo gen stalo sie slowem zastrzezonym (reserved keyword) w nowszych wersjach Rusta (edycja 2024), poniewaz jest przygotowywane pod obsluge generatorów (coroutin).
-AI dobre follow'upy dalsze szlifowanie kodu:
-split_at_mut: W Rust nie uzywamy indeksów do dzielenia tablicy w rekurencji (ze wzgledu na bezpieczenstwo pamieci). Metoda ta dzieli jeden "slice" na dwa mniejsze, które mozna modyfikowac niezaleznie.
-rayon::join: To serce wielowatkowosci w Rust. Zamiast tworzyc nowy watek, system sprawdza, czy jakis inny watek procesora jest wolny i moze "ukrasc" zadanie. Jesli nie, wykonuje je na biezacym watku (brak narzutu).
-Pamiec: W metodzie merge tworzymy Vec. Przy tescie 100M elementów zuzycie pamieci bedzie widoczne, poniewaz Merge Sort nie jest algorytmem typu in-place.
-Czy chcesz dowiedziec sie, jak zoptymalizowac merge, aby uniknac czestych alokacji Vec (co znacznie przyspieszy sortowanie)?
+* !!! Tryb Debug: Jesli uruchamiasz przez cargo run, kod jest bardzo wolny. Zawsze uzywaj cargo run --release do testów wydajnosciowych. Róznica moze byc 10-100 krotna.
+* ! Generator: thread_rng() jest kryptograficznie bezpieczny (ChaCha12), co jest wolniejsze niz prosty Random z C#. Jesli zalezy Ci na ekstremalnej predkosci, uzyj biblioteki rand_pcg (generator typu PCG).
+* cargo
+* czy rust jest w C++? ocb...
+* C++ linker ?
+* rayon
+* W jezyku Rust najbardziej idiomatycznym sposobem na stworzenie dynamicznej listy liczb calkowitych jest uzycie struktury Vec<T> (wektora). W przeciwienstwie do tablic ([T; N]), które maja staly rozmiar znany juz w czasie kompilacji, wektory przechowuja dane na stercie (heap) i moga dowolnie rosnac lub zmniejszac sie w trakcie dzialania programu.
+* typ modul crate
+* mod use 
+* Rust uses snake_case (simple_threadable_monte_carlo_pi.rs) for all file and directory names.
+* Structs follow UpperCamelCase (also known as PascalCase).
+* surowy identyfikator: rng.gen() >> rng.r#gen() - Slowo gen stalo sie slowem zastrzezonym (reserved keyword) w nowszych wersjach Rusta (edycja 2024), poniewaz jest przygotowywane pod obsluge generatorów (coroutin).
+* AI dobre follow'upy dalsze szlifowanie kodu:
+* split_at_mut: W Rust nie uzywamy indeksów do dzielenia tablicy w rekurencji (ze wzgledu na bezpieczenstwo pamieci). Metoda ta dzieli jeden "slice" na dwa mniejsze, które mozna modyfikowac niezaleznie.
+* rayon::join: To serce wielowatkowosci w Rust. Zamiast tworzyc nowy watek, system sprawdza, czy jakis inny watek procesora jest wolny i moze "ukrasc" zadanie. Jesli nie, wykonuje je na biezacym watku (brak narzutu).
+* Pamiec: W metodzie merge tworzymy Vec. Przy tescie 100M elementów zuzycie pamieci bedzie widoczne, poniewaz Merge Sort nie jest algorytmem typu in-place.
+* Czy chcesz dowiedziec sie, jak zoptymalizowac merge, aby uniknac czestych alokacji Vec (co znacznie przyspieszy sortowanie)?
 
 
