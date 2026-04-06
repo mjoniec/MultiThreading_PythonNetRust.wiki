@@ -1,4 +1,4 @@
-Multi Threading - Python vs Net vs Rust
+# Multi Threading - Python vs Net vs Rust
 * test for like immediate user await'able for a response experience ... not super long calculations
 * slaby test environment - some windows instance, debug mode...
 * how to tell if each algo impl was tailored per language strong points? how to implement Ie: Merge Sort, Traveling Salesman etc with Rust in mind...
@@ -8,7 +8,7 @@ Multi Threading - Python vs Net vs Rust
 
 Follow'ups:
 
-NET
+# NET
 * slnx vs old sln
 * co nowego w net 10
 * static vs non static w net 10 cos nowego, kontekst performance'u
@@ -21,7 +21,7 @@ NET
 * Ai analiza algo co i dlaczego: W .NET Core implementacja równolegla (parallel) Merge Sort najlepiej sprawdza sie przy uzyciu Task Parallel Library (TPL). Zamiast tworzyc nowy watek dla kazdego podzialu, co mogloby doprowadzic do "eksplozji watków" i spadku wydajnosci, stosuje sie podejscie hybrydowe z tzw. progiem (threshold). wady i zalety technologi per problemy techniczne w domenie software lotniczej - pojedynczy uzytkownik vs wielu
 
 
-Python:
+# Python:
 * porownanie kodu python do oryginalu net - analiza funkcja z afunkcje pod dyskusje
 * follow up do zadan w git: 3 warianty: po prostu multithread, odbicie z net core + wpisanie dokladniej kwerendy z intencja using 3.14t with gil disabled with uv & virtual
 * co to GIL?
@@ -37,7 +37,7 @@ Python:
 * po co ta blokada unsigned script i koniecznosc bypassu?
 * co to jest uv python ??  - uv is (Rust-based) Python package manager and project manager designed to replace: pip, pip-tools, virtualenv, and pyenv
 
-Rust
+# Rust
 * !!! Tryb Debug: Jesli uruchamiasz przez cargo run, kod jest bardzo wolny. Zawsze uzywaj cargo run --release do testów wydajnosciowych. Róznica moze byc 10-100 krotna.
 * ! Generator: thread_rng() jest kryptograficznie bezpieczny (ChaCha12), co jest wolniejsze niz prosty Random z C#. Jesli zalezy Ci na ekstremalnej predkosci, uzyj biblioteki rand_pcg (generator typu PCG).
 * cargo
